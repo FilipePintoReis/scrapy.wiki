@@ -37,7 +37,7 @@ This class extends OrderedDict, which in turn extends the normal python dictiona
 OrderedDicts are normal dictionaries that maintain the order of inserted entries upon being iterated over.  
 In order to override the operations `dict[key] = val` and `dict[key]` this class overrides the internal methods `__setitem__` and `__getitem__`, respectively.  
 Since the objective is to have values that are not used for a certain amount of time to expire, we came up with the following idea; Whenever an object is inserted into this dictionary, it saves the current timestamp. Whenever an object is accessed in the dictionary, the entry is deleted and reinserted again with the new timestamp.  
-Whenever any of these two operations are performed, we iterate over the dictionary, from oldest entry to newest, and removing all expired entries until we find a valid one.  
+Whenever any of these two operations are performed, we iterate over the dictionary, from oldest entry to newest, and remove all expired entries until we find a valid one.  
 Entry validity is checked by comparing the difference between an entry's latest access and the current time with a predefined threshold.
 
  
