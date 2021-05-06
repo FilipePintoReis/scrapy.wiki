@@ -21,7 +21,7 @@ To fix this problem we changed 3 files:
 The majority of the changes happened in scrapy/utils/datatypes.py as it contained the class to be changed, while scrapy/resolver.py was changed because it calls an instance of the changed class, and tests/test_utils_datatypes.py contains a unit test for the newly added feature.
 
 Changes to scrapy/resolver.py:  
-![](https://github.com/FilipePintoReis/ces-feup/blob/master/img/datatypes.png)
+![[datatype](https://github.com/scrapy/scrapy/blob/master/scrapy/resolver.py)](https://github.com/FilipePintoReis/ces-feup/blob/master/img/datatypes.png)
 
 Changes to scrapy/utils/datatypes.py: 
 ![](https://github.com/FilipePintoReis/ces-feup/blob/master/img/datatypes_test.png)
