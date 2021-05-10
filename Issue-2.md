@@ -15,8 +15,8 @@ There's a file that allows a contributor to run scrapy in a dockerized environme
 To fix this problem we added:
 * Dockerfile
 
-The dockerfile is based on an ubuntu image, where we installed Anaconda, followed by each one of the dependencies needed to run the code.  
-Finally, the dockerfile copies scrapy's source code to the container.
+The docker file is based on an ubuntu image, where we installed Anaconda, followed by each one of the dependencies needed to run the code.  
+Finally, the docker file copies scrapy's source code to the container.
 
 Snippet of Dockerfile:
 
@@ -24,11 +24,11 @@ Snippet of Dockerfile:
 
 
 ## Design of the fix
-The initial PR included not only the Docker file, but also:
+The initial PR included not only the Docker file but also:
 * A mock project generated running the command "scrapy startproject \<name of the project\>".
 * A file that calls scrapy's cmdline to run the command "scrapy crawl \<name of the spider\>".  
-After discussing with one of the maintainers in the [pull request](https://github.com/scrapy/scrapy/pull/5139), we agreed that it didn't make sense to add a scrapy project to the repository just for the sake of showing the docker file worked, and we reduced the changes to just the dockerfile.
-Although we found the missing dependencies by running the scrapy crawl command and fixing each subsequent error, we learned by transerving the repository that we could have checked all the dependencies inside the repository's _Insights_ > _Dependency Graph_. Moreover, while discussing with one of the maintainers we learned a cleaner and faster way to install all the dependencies would be to just run `pip install <path to scrapy>`, as scrapy already contains a setup.py file.
+After discussing with one of the maintainers in the [pull request](https://github.com/scrapy/scrapy/pull/5139), we agreed that it didn't make sense to add a scrapy project to the repository just for the sake of showing the docker file worked, and we reduced the changes to just the docker file.
+Although we found the missing dependencies by running the scrapy crawl command and fixing each subsequent error, we learned by transversing the repository that we could have checked all the dependencies inside the repository's _Insights_ > _Dependency Graph_. Moreover, while discussing with one of the maintainers we learned a cleaner and faster way to install all the dependencies would be to just run `pip install <path to scrapy>`, as scrapy already contains a setup.py file.
 
 ## Aftermath
 The main argument for the development of this feature was that it's complicated to install Scrapy on Windows because it requires Anaconda for package management, but recently a new way to install this library using pip has been developed and this issue has been closed.
