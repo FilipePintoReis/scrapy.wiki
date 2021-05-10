@@ -25,8 +25,8 @@ Snippet of Dockerfile:
 
 ## Design of the fix
 The initial PR included not only the Docker file, but also:
-* A mock project generated running the command "scrapy startproject <name of the project>".
-* A file that calls scrapy's cmdline to run the command "scrapy crawl <name of the spider>".  
+* A mock project generated running the command "scrapy startproject \<name of the project\>".
+* A file that calls scrapy's cmdline to run the command "scrapy crawl \<name of the spider\>".  
 After discussing with one of the maintainers in the [pull request](https://github.com/scrapy/scrapy/pull/5139), we agreed that it didn't make sense to add a scrapy project to the repository just for the sake of showing the docker file worked, and we reduced the changes to just the dockerfile.
 Although we found the missing dependencies by running the scrapy crawl command and fixing each subsequent error, we learned by transerving the repository that we could have checked all the dependencies inside the repository's _Insights_ > _Dependency Graph_. Moreover, while discussing with one of the maintainers we learned a cleaner and faster way to install all the dependencies would be to just run `pip install <path to scrapy>`, as scrapy already contains a setup.py file.
 
