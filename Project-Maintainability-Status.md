@@ -4,8 +4,8 @@ We chose 3 categories related to maintainability and scored each from 1 to 5.
 
 ## Documentation
 ## Source-code
-This project runs a series of [workflows](https://github.com/scrapy/scrapy/tree/master/.github/workflows)
-Uses PEP8
+This project runs a series of [workflows](https://github.com/scrapy/scrapy/tree/master/.github/workflows).  
+Uses PEP8.  
 ## Community support
 
 
