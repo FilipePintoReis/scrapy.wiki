@@ -1,5 +1,5 @@
 # Project Maintainability Status
-This page evaluates the maintainability status of [Scrapy](https://github.com/scrapy/scrapy). 
+This page evaluates the maintainability status of [Scrapy](https://github.com/scrapy/scrapy).  
 We chose 3 categories related to maintainability and scored each from 1 to 5.
 
 ## Documentation
