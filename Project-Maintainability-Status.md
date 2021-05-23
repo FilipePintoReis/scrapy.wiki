@@ -1,10 +1,9 @@
 # Project Maintainability Status
 This page evaluates the maintainability status of [Scrapy](https://github.com/scrapy/scrapy). 
-We chose X categories related to maintainability and scored each from 1 to 5.
+We chose 3 categories related to maintainability and scored each from 1 to 5.
 
 ## Documentation
 ## Source-code
-Linter and tests in the pipeline.
 This project runs a series of [workflows](https://github.com/scrapy/scrapy/tree/master/.github/workflows)
 ## Community support
 
