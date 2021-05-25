@@ -2,7 +2,7 @@
 This page evaluates the maintainability status of [Scrapy](https://github.com/scrapy/scrapy).  
 We chose 3 categories related to maintainability and scored each from 1 to 5.
 
-## Documentation 
+## Documentation Source-code 5/5✰
 Scrapy contains extensive [documentation](https://docs.scrapy.org/en/latest/) that covers the topics about first steps, such as installation and basic examples; ### PLEASE CONTINUE ME
 
 ## Source-code 4/5✰
