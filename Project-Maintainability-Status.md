@@ -9,15 +9,21 @@ Scrapy contains extensive [online documentation](https://docs.scrapy.org/en/late
 ## Source-code 4/5✰
 
 We ranked the source code's maintainability using 4 factors from IEEE 1219-1998, Standard for Software Maintenance, namely completeness, comprehensibility, consistency, and safety. 
-* Completeness: Although new epics are being developed, such as HTTP/2 support, the main functionalities are complete and the code is deployed.
-* Comprehensibility: The maintainers of scrapy are skillful python programmers, so they seem to do some unintuitive things sometimes, an example of this was a bit of code that went like this:  
+
+### Completeness
+Although new epics are being developed, such as HTTP/2 support, the main functionalities are complete and the code is deployed.
+
+### Comprehensibility
+The maintainers of scrapy are skillful python programmers, so they seem to do some unintuitive things sometimes, an example of this was a bit of code that went like this:  
 
 _a = randint(0,10)_  
 _if a:_  
 _#......Do Action_
 
 This won't make any sense to you unless you know that python casts numbers different from 0 to True and equal to 0 to False, while in other programming languages this sort of cast is only possible between 0 and 1. Besides that, quite a few external libraries are used, alongside advanced python concepts. All of this takes a toll on the comprehensibility of the code (at least for non-experts in python).  
-* Consistency: This project uses a linter (pylint) to maintain style consistency across the project.  
+
+### Consistency 
+This project uses a linter (pylint) to maintain style consistency across the project.  
 In addition, PEP8 and PEP257 code practices are adopted.  
 As seen in the documentation:  
   
@@ -25,7 +31,8 @@ _A universal convention supplies all of maintainability, clarity, consistency, a
 What it doesn't do is insist that you follow it against your will. That's Python!_  
 —Tim Peters on comp.lang.python, 2001-06-16
   
-* Safety: This project runs a series of [workflows](https://github.com/scrapy/scrapy/tree/master/.github/workflows) which makes certain tests run and ensures that no catastrophe happens.
+### Safety
+This project runs a series of [workflows](https://github.com/scrapy/scrapy/tree/master/.github/workflows) which makes certain tests run and ensures that no catastrophe happens.
 
 ## Community support 4/5✰
 There's an active set of maintainers from [Zyte](https://www.zyte.com/) as well as several users who submit and work on issues. 
