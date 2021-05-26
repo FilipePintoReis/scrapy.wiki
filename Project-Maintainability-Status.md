@@ -16,9 +16,11 @@ Although new epics are being developed, such as HTTP/2 support, the main functio
 ### Comprehensibility
 The maintainers of scrapy are skillful python programmers, so they seem to do some unintuitive things sometimes, an example of this was a bit of code that went like this:  
 
-_a = randint(0,10)_  
-_if a:_  
-_#......Do Action_
+```
+a = randint(0,10)
+if a:
+    #Do Action
+```
 
 This won't make any sense to you unless you know that python casts numbers different from 0 to True and equal to 0 to False, while in other programming languages this sort of cast is only possible between 0 and 1. Besides that, quite a few external libraries are used, alongside advanced python concepts. All of this takes a toll on the comprehensibility of the code (at least for non-experts in python).  
 
