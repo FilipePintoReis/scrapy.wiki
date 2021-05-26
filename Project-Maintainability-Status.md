@@ -27,5 +27,7 @@ What it doesn't do is insist that you follow it against your will. That's Python
   
 * Safety: This project runs a series of [workflows](https://github.com/scrapy/scrapy/tree/master/.github/workflows) which makes certain tests run and ensures that no catastrophe happens.
 
-## Community support
-
+## Community support 4/5✰
+There's an active set of maintainers from [Zyte](https://www.zyte.com/) as well as several users who submit and work on issues. 
+From our experience, most users reply with a couple of days delay, and the maintainers helped us out with some beginner questions.
+Our only complaint is a lack of empathy from non-maintainer users towards beginners who wish to contribute but don't know all the good practices.
